@@ -8,8 +8,8 @@
   "author": "Lukas Klier",
   "license": "MIT",
   "scripts": {
-    "test": "node index.js test.txt",
-    "start": "node index.js real.txt"
+    "test": "node index.js test",
+    "start": "node index.js real"
   },
   "dependencies": {
     "mathjs": "^12.2.1"
