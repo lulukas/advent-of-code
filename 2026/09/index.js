@@ -6,7 +6,7 @@ export const getPart1 = (filePath) => {
     throw new Error(`2026 Day 09 Part 1 has not been implemented.`)
   }
 
-  return lines.length
+  return lines
 }
 
 export const getPart2 = (filePath) => {
@@ -15,5 +15,5 @@ export const getPart2 = (filePath) => {
     throw new Error(`2026 Day 09 Part 2 has not been implemented.`)
   }
 
-  return lines.length
+  return lines
 }
