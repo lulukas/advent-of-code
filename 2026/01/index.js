@@ -21,14 +21,14 @@ export const getPart1 = (filePath) => {
     .sort((a, b) => b[1] - a[1])
     .slice(0, 3)
 
-  return threeMostCommon.reduce((acc, [line, count]) => acc * +line, 1)
+  return threeMostCommon.reduce((acc, [line]) => acc * +line, 1)
 }
 
 export const getPart2 = (filePath) => {
   const lines = getLines(filePath)
 
   if (lines.length === 1 && lines[0] === '') {
-    throw new Error(`2026 Day 01 Part 1 has not been implemented.`)
+    throw new Error(`2026 Day 01 Part 2 has not been implemented.`)
   }
 
   const counts = {}
@@ -41,9 +41,9 @@ export const getPart2 = (filePath) => {
     }
   })
 
-  const threeMostCommon = Object.entries(counts)
+  const threeLeastCommon = Object.entries(counts)
     .sort((a, b) => a[1] - b[1])
     .slice(0, 3)
 
-  return threeMostCommon.reduce((acc, [line, count]) => acc * +line, 1)
+  return threeLeastCommon.reduce((acc, [line]) => acc * +line, 1)
 }
